@@ -50,7 +50,7 @@ Outside of work, I like to **experiment with modern technologies through persona
 ## 📫 Get in Touch
 
 <p>
-  <a href="mailto:hello@agomezsittima.dev"><img src="https://img.shields.io/badge/Email-hello%40agomezsittima.dev-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:contact@agomezsittima.dev"><img src="https://img.shields.io/badge/Email-contact%40agomezsittima.dev-red?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://agomezsittima.dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-agomezsittima-blue?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
